@@ -1,8 +1,9 @@
 # Concepts to learn
 
 ## Programming
+
 1. Generic Datatype Definition. 
-Generic datatype definition
+
 
 ## Concepts
 
