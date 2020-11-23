@@ -5,7 +5,7 @@
 
 * An object of type Uncertain<T> encapsulates a random variable that has numeric type T.​
 * Computations are represented by constructing a Bayesian network which are directed acyclic graphs. The Bayesian network is then evaluated.​
-*** Components of Bayesian Network​**
+** Components of Bayesian Network​**
 > * Nodes -> Random variables​
 > * Edges -> Conditional dependencies between random variables​
 > * Leaf nodes -> Distributions​
