@@ -31,9 +31,17 @@ Similarly to the naive case, the sensor is still noisy. however, instead of taki
 
 The Bayes life case is an improved version of the sensor life case. The idea is as follows: instead of taking all the random samples from the noisy sensor, take the measurements that are only greater than or equal to 0.5. This way we have a more meaningful distribution and enables to tolerate the noises effectively to some extend. 
 
+
+### Note 
+
+It should be noted that the sampling function implemented in Game of Life (c++) is `Histogram`. While in the c# code and paper the sampling function used is the `Monte Carelo` method. This is to be updated later on after understanding how Monte Carlo Sampling works. 
+
+
+
 ## GPS (To be updated)
 
 # Questions 
+
 
 
 
