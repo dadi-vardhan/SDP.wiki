@@ -11,3 +11,7 @@
 > * Edges -> Conditional dependencies between random variables​
 > * Leaf nodes -> Distributions​
 > * Inner nodes -> Sequence of operations
+
+## Questions 
+
+* In section 3.3 (page 55) "Since we know the distributions of the leaf nodes A, B, and C, ...etc". If I understand correctly, the calculation of the conditional probability is not directly by applying Bayes theorem but rather by conditioning events. For example, In Game of Life case study, the implementation of Bayes life was not directly by calculating the conditional probability, but rather by conditioning the measurements themselves (if sense > 0.5 ..) and this way, the Bayes theorem in the paper only shows the core concept behind calculating conditional probabilities. To what extent is that correct? 
