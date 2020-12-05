@@ -1,4 +1,5 @@
 Here, the main concepts of section 5 **Case Studies** are mentioned in order to give an idea about what is technically implemented. 
+Questions are added on the end of the Page. 
 
 
 ## Game of Life 
@@ -31,5 +32,8 @@ Similarly to the naive case, the sensor is still noisy. however, instead of taki
 The Bayes life case is an improved version of the sensor life case. The idea is as follows: instead of taking all the random samples from the noisy sensor, take the measurements that are only greater than or equal to 0.5. This way we have a more meaningful distribution and enables to tolerate the noises effectively to some extend. 
 
 ## GPS (To be updated)
+
+# Questions 
+
 
 
