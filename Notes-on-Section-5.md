@@ -1,4 +1,4 @@
-Here, the main concepts of section 5 **Case Studies** are mentioned in order to give an idea about what is technically implemented. 
+Here, the main concepts of section 5 (**Case Studies**) are mentioned in order to give an idea about what is technically implemented. 
 Questions are added on the end of the Page. 
 
 
