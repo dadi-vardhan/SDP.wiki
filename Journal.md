@@ -14,3 +14,14 @@
 3. Bernoulli, and binomial discrete random variable.
 4. Alpha, Cauchy continuous random variable.
 5. Multivariate normal, multinomial, random variable.
+
+
+## **Week-3**
+### Task
+* Create Conway's game of life.
+* Notes on generic data type.
+
+### Progress of Each Member
+### Manoj Kumar Murugan
+1. Created conway's game of life using openCV.
+2. Created slides on Generic data type.
