@@ -16,7 +16,7 @@
 5. Multivariate normal, multinomial, random variable.
 
 
-## **Week-3**
+## **Week-2**
 ### Task
 * Create Conway's game of life.
 * Notes on generic data type.
