@@ -22,7 +22,7 @@
 ### Hammam Abdelwahab 
 1. [Created a GUI layout of the calculator.](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/GUI%20calcualtor/calc_cpp)
 2. [Added Test Cases for a C++ Calculator. ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/GUI%20calcualtor/test_calc_cpp)
-
+3. [Implemented Coin Flip experiment + visualization of distributions.](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/coin_flip_and_distributions/Hammam_coin_toss_simulator_and_distributions)
 ***
 
 
