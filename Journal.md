@@ -6,3 +6,11 @@
   * that implements 2 discrete random variables and plots their probability mass functions against the random variable.
   * that implements 2 continuous random variables and plots their probability density functions against the random variable.
   * that implements 2 multivariate random variables and plots their probability density functions against the random variable.
+
+### Progress of Each Member
+### Manoj Kumar Murugan
+1. Created notes on the paper.
+2. Created coin flip random experiment.
+3. Bernoulli, and binomial discrete random variable.
+4. Alpha, Cauchy continuous random variable.
+5. Multivariate normal, multinomial, random variable.
