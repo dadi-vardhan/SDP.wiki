@@ -38,4 +38,4 @@
 
 ### Hammam Abdelwahab 
 1. [Added draft of Uncertainty header file  + Gaussian header file for C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Uncertain_T/cpp)
-2. [Implemented Game of Life (with uncertainty) by C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Game_of_life/game_of_life_Hammam)
+2. [Implemented Game of Life by C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Game_of_life/game_of_life_Hammam)
