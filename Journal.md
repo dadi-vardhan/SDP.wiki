@@ -1,3 +1,5 @@
+# Tasks per week 
+
 ## **Week-1**
 ### Task
 * Making **slides** on notes taken from reading the paper _J. Bornholt, T. Mytkowicz, and K. S. McKinley, “Uncertain : A First-Order Type for Uncertain Data,” in Proceedings of the 19thinternational conference on Architectural support for programminglanguages and operating systems, New York, NY, USA, Feb. 2014,pp. 51–66, doi: 10.1145/2541940.2541958._
@@ -17,6 +19,13 @@
 5. Multivariate normal, multinomial, random variable.
 6. Created a GUI layout of the calculator.
 
+### Hammam Abdelwahab 
+1. [Created a GUI layout of the calculator.](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/GUI%20calcualtor/calc_cpp)
+2. [Added Test Cases for a C++ Calculator. ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/GUI%20calcualtor/test_calc_cpp)
+
+***
+
+
 ## **Week-2**
 ### Task
 * Create Conway's game of life.
@@ -26,3 +35,7 @@
 ### Manoj Kumar Murugan
 1. Created conway's game of life using openCV.
 2. Created slides on Generic data type.
+
+### Hammam Abdelwahab 
+1. [Added draft of Uncertainty header file  + Gaussian header file for C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Uncertain_T/cpp)
+2. [Implemented Game of Life (with uncertainty) by C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Game_of_life/game_of_life_Hammam)
