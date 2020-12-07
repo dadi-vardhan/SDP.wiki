@@ -31,10 +31,10 @@
 * Created a ipynotebook explaining the Discrete, continuous, uni-variate and multivariate distributions using a coin flip simulator.
 
 ### Krishnateja Nallanukala
-1.Created notes on paper and probability theory.
-2.Created calculator logic code for GUI based calculator.
-3.Implemented coinflip simulator in jupyternotebook.
-4.Implemented visualization of Discrete,Continuous, Multi variant distributions.
+1. Created notes on paper and probability theory.
+2. Created calculator logic code for GUI based calculator.
+3. Implemented coinflip simulator in jupyternotebook.
+4. Implemented visualization of Discrete,Continuous, Multi variant distributions.
 
 ## **Week-2**
 ### Task
