@@ -25,6 +25,10 @@
 3. [Implemented Coin Flip experiment + visualization of distributions.](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/coin_flip_and_distributions/Hammam_coin_toss_simulator_and_distributions)
 ***
 
+**Vishnu Vardhan Dadi**
+* Implemented calculator logic code for gui based calculator.
+* Notes on probability theory and Uncertain<T> paper.
+* Created a ipynotebook explaining the Discrete, continuous, uni-variate and multivariate distributions using a coin flip simulator.
 
 ## **Week-2**
 ### Task
@@ -39,3 +43,6 @@
 ### Hammam Abdelwahab 
 1. [Added draft of Uncertainty header file  + Gaussian header file for C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Uncertain_T/cpp)
 2. [Implemented Game of Life in C++ ](https://github.com/dadi-vardhan/SDP/tree/master/SDP_Assignments/Game_of_life/game_of_life_Hammam)
+
+**Vishnu Vardhan Dadi**
+* Implementation of conway's game of life in python.
