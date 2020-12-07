@@ -30,6 +30,12 @@
 * Notes on probability theory and Uncertain<T> paper.
 * Created a ipynotebook explaining the Discrete, continuous, uni-variate and multivariate distributions using a coin flip simulator.
 
+### Krishnateja Nallanukala
+1.Created notes on paper and probability theory.
+2.Created calculator logic code for GUI based calculator.
+3.Implemented coinflip simulator in jupyternotebook.
+4.Implemented visualization of Discrete,Continuous, Multi variant distributions.
+
 ## **Week-2**
 ### Task
 * Create Conway's game of life.
@@ -46,3 +52,6 @@
 
 **Vishnu Vardhan Dadi**
 * Implementation of conway's game of life in python.
+
+### Krishna Teja Nallanukala
+1. Implementation of conway's game of life using python.
