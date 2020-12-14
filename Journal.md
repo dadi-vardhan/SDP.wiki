@@ -61,9 +61,14 @@
 None
 ### Krishnateja Nallanukala
 None
+### Vishnu Vardhan dadi
+Uncertain T UML diagram
 ## **Week-4**
 ### Manoj Kumar Murugan
 Implementation of NaiveLife on Conway's game of life. 
 ### Krishnateja Nallanukala
 1. Implementation of Gaussian class
 2. Implementation of Naivelife on game of life
+### Vishnu Vardhan dadi
+1. GPS data update.
+2. Partial implementation of Uncertain T gaussian on GPS data.
