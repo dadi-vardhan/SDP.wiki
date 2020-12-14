@@ -65,5 +65,5 @@ None
 ### Manoj Kumar Murugan
 Implementation of NaiveLife on Conway's game of life. 
 ### Krishnateja Nallanukala
-Implementation of Gaussian class
-Implementation of Naivelife on game of life
+1. Implementation of Gaussian class
+2. Implementation of Naivelife on game of life
