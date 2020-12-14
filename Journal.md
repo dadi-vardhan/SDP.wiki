@@ -59,7 +59,11 @@
 ## **Week-3**
 ### Manoj Kumar Murugan
 None
-
+### Krishnateja Nallanukala
+None
 ## **Week-4**
 ### Manoj Kumar Murugan
 Implementation of NaiveLife on Conway's game of life. 
+### Krishnateja Nallanukala
+Implementation of Gaussian class
+Implementation of Naivelife on game of life
