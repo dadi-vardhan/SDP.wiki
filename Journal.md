@@ -66,6 +66,7 @@ Uncertain T UML diagram
 ## **Week-4**
 ### Manoj Kumar Murugan
 Implementation of NaiveLife on Conway's game of life. 
+Implementation of SensorLife on Conway's game of life.
 ### Krishnateja Nallanukala
 1. Implementation of Gaussian class
 2. Implementation of Naivelife on game of life
